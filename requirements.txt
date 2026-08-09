@@ -1,0 +1,11 @@
+# Core detection + video I/O
+ultralytics>=8.2.0          # YOLOv8/YOLO11 models + inference
+opencv-python>=4.9.0        # video capture, drawing, display
+
+# SORT tracker dependencies
+numpy>=1.24
+scipy>=1.11                 # linear_sum_assignment (Hungarian algorithm)
+
+# Optional: Deep SORT tracker (appearance-based re-ID)
+# Comment out if you only plan to use --tracker sort
+deep-sort-realtime>=1.3.2
